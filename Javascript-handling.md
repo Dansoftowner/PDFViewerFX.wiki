@@ -11,7 +11,7 @@ For example:
 ```
 It will produce this result:
 
-![the element turned into red color](screenshots/jstasks/redbtn.jpg)
+![the element turned into red color](https://raw.githubusercontent.com/Dansoftowner/PDFViewerFX/master/screenshots/jstasks/redbtn.jpg)
 
 Or
 ```java
@@ -19,7 +19,7 @@ pdfDisplayer.executeScript("document.getElementById('secondaryToolbarToggle').st
 ```
 It will produce this result:
 
-![the element turned into blue color](screenshots/jstasks/redbtn.jpg)
+![the element turned into blue color](https://raw.githubusercontent.com/Dansoftowner/PDFViewerFX/master/screenshots/jstasks/bluebtn.jpg)
 
 And of course, you can execute every other js code with it.
 
