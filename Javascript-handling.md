@@ -1,4 +1,4 @@
-PDFViewerFX library uses the [pdf.js](https://github.com/mozilla/pdf.js/) javascript library, and 
+PDFViewerFX library uses the [pdf.js](https://github.com/mozilla/pdf.js/) javascript library to read pdf documents, and 
 just wraps it into a javaFX node.
 
 That's why you can execute javascript code with the PDFDisplayer.
