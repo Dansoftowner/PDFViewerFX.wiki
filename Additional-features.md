@@ -1,7 +1,7 @@
 In this page we talk about additional features in this library.
 
 ### Visibility of secondaryToolbarToggle 
-The button wich has the 'secondaryToolbarToggle' id, is this button:
+The button which has the 'secondaryToolbarToggle' id, is this button:
 
 ![secondaryToolbarToggle button](https://raw.githubusercontent.com/Dansoftowner/PDFViewerFX/master/screenshots/additional/secondaryToolbarToggle.jpg)
 
@@ -14,7 +14,7 @@ displayer.setSecondaryToolbarToggleVisibility(false); //you pass false if you wa
 This will produce this result:
 ![secondaryToolbarToggle button is unvisible](https://raw.githubusercontent.com/Dansoftowner/PDFViewerFX/master/screenshots/additional/secondaryToolbarToggleUnvisible.jpg)
 
-### Set the visibility of any element wich has id
+### Set the visibility of any element which has id
 
 If you want to set the visibility of an element by it's id you can use the `setVisibilityOf(String id, boolean val)`
 method. 
