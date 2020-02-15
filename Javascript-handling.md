@@ -18,6 +18,7 @@ Or
 pdfDisplayer.executeScript("document.getElementById('secondaryToolbarToggle').style.backgroundColor = 'blue';");
 ```
 It will produce this result:
+
 ![the element turned into blue color](screenshots/jstasks/redbtn.jpg)
 
 And of course, you can execute every other js code with it.
