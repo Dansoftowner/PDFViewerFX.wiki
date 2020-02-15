@@ -27,4 +27,9 @@ displayer.setVisibilityOf("sidebarToggle", false);
 It will hide the sidebarToggle button:
 ![sidebarToggle is unvisible](https://raw.githubusercontent.com/Dansoftowner/PDFViewerFX/master/screenshots/additional/sidebarToggleUnvisible.jpg)
 
- 
+### Navigate by page
+You can navigate to a page of a pdf from java code with the method called `navigateByPage(int pageNum)`.
+This method may not work sometimes because maybe the pdf document is not loaded yet when you call this method.
+If you use this method for example from a button's event handler it may work.
+
+
